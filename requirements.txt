@@ -1,0 +1,5 @@
+langchain
+langchain-chroma
+unsloth
+mlx-lm
+pypdf
